@@ -39,10 +39,14 @@ It helps a crew member with no medical training notice slow, silent changes and 
 
 ## Contents
 
-[The problem](#the-problem) · [See it](#see-it) · [Try it live in two minutes](#try-it-live-in-two-minutes) · [How it works](#how-it-works) · [Features](#features) · [Validation on simulated missions](#validation-on-simulated-missions) · [NASA and partner resources](#nasa-and-partner-resources) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Use of AI tools](#use-of-ai-tools) · [Recognition](#recognition) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
+[Achievements](#achievements) · [The problem](#the-problem) · [See it](#see-it) · [Try it live in two minutes](#try-it-live-in-two-minutes) · [How it works](#how-it-works) · [Features](#features) · [Validation on simulated missions](#validation-on-simulated-missions) · [NASA and partner resources](#nasa-and-partner-resources) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Use of AI tools](#use-of-ai-tools) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
 
 > [!CAUTION]
 > Decision support in a prototype. **Not a medical device and not a diagnosis.**
+
+## Achievements
+
+🌍 Selected as a **Global Nominee**, NASA Space Apps Challenge 2026
 
 ## The problem
 
@@ -214,10 +218,6 @@ firebase deploy --only hosting
 ## Use of AI tools
 
 The code in this repository was generated with Claude (Anthropic) under the direction of Team V-Sync and reviewed by the team. Research summaries were prepared with the same tool and checked against the linked sources. Sound effects are synthesised in the browser with the Web Audio API. No AI-generated images, audio or video are used, and no NASA logos or mission identifiers appear.
-
-## Recognition
-
-🌍 Selected as a **Global Nominee**, NASA Space Apps Challenge 2026
 
 ## Team
 
