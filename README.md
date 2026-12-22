@@ -9,6 +9,8 @@
 **Health monitoring for astronauts who are too far from Earth to wait for an answer.**<br>
 It helps a crew member with no medical training notice slow, silent changes and decide what to do.
 
+🌍 **Global Nominee**, NASA Space Apps Challenge 2026
+
 [![Live](https://img.shields.io/badge/live-open%20the%20app-2ea44f?style=for-the-badge)](https://vitalsync-vsync.vercel.app)
 
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
@@ -39,14 +41,10 @@ It helps a crew member with no medical training notice slow, silent changes and 
 
 ## Contents
 
-[Achievements](#achievements) · [The problem](#the-problem) · [See it](#see-it) · [Try it live in two minutes](#try-it-live-in-two-minutes) · [How it works](#how-it-works) · [Features](#features) · [Validation on simulated missions](#validation-on-simulated-missions) · [NASA and partner resources](#nasa-and-partner-resources) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Use of AI tools](#use-of-ai-tools) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
+[The problem](#the-problem) · [See it](#see-it) · [Try it live in two minutes](#try-it-live-in-two-minutes) · [How it works](#how-it-works) · [Features](#features) · [Validation on simulated missions](#validation-on-simulated-missions) · [NASA and partner resources](#nasa-and-partner-resources) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Use of AI tools](#use-of-ai-tools) · [Team](#team) · [Tech stack](#tech-stack) · [Licence](#licence)
 
 > [!CAUTION]
 > Decision support in a prototype. **Not a medical device and not a diagnosis.**
-
-## Achievements
-
-🌍 Selected as a **Global Nominee**, NASA Space Apps Challenge 2026
 
 ## The problem
 
